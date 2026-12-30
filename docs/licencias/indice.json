@@ -1,0 +1,67 @@
+[
+ {
+  "nombre": "Readium Kotlin Toolkit 3.4.0 y Readium CSS",
+  "detalle": "El motor que muestra el libro y su voz · BSD de 3 cláusulas",
+  "archivo": "readium.txt"
+ },
+ {
+  "nombre": "AndroidX, CameraX 1.7.0 y Media3 1.11.0",
+  "detalle": "Pantallas, cámara y audio · Apache 2.0",
+  "archivo": "apache-2.0.txt"
+ },
+ {
+  "nombre": "Kotlin 2.4.20 y kotlinx (JetBrains)",
+  "detalle": "Lenguaje y bibliotecas · Apache 2.0",
+  "archivo": "apache-2.0.txt"
+ },
+ {
+  "nombre": "MediaPipe Tasks Vision 0.10.35 y Face Landmarker",
+  "detalle": "Reconoce los guiños dentro del equipo · Apache 2.0",
+  "archivo": "apache-2.0.txt"
+ },
+ {
+  "nombre": "Google Play services Auth 22.0.0",
+  "detalle": "Inicio de sesión con Google · Android SDK License",
+  "archivo": "google-play-services.txt"
+ },
+ {
+  "nombre": "Guava, Dagger, Flogger, AutoValue, Timber, Koi y otras",
+  "detalle": "Bibliotecas de apoyo · Apache 2.0",
+  "archivo": "apache-2.0.txt"
+ },
+ {
+  "nombre": "jsoup 1.23.2",
+  "detalle": "Lee el texto de los libros · MIT",
+  "archivo": "jsoup.txt"
+ },
+ {
+  "nombre": "Protocol Buffers 4.26.1",
+  "detalle": "Formato de datos de MediaPipe · BSD de 3 cláusulas",
+  "archivo": "protobuf.txt"
+ },
+ {
+  "nombre": "Checker Framework (anotaciones)",
+  "detalle": "MIT",
+  "archivo": "checker.txt"
+ },
+ {
+  "nombre": "Literata",
+  "detalle": "Letra de la app y de los libros · SIL Open Font License 1.1",
+  "archivo": "literata.txt"
+ },
+ {
+  "nombre": "OpenDyslexic",
+  "detalle": "Fuente incluida en Readium · CC BY 3.0 y Bitstream Vera",
+  "archivo": "opendyslexic.txt"
+ },
+ {
+  "nombre": "Accessible DfA",
+  "detalle": "Fuente incluida en Readium · SIL Open Font License 1.1",
+  "archivo": "accessible-dfa.txt"
+ },
+ {
+  "nombre": "iA Writer Duospace",
+  "detalle": "Fuente incluida en Readium, basada en IBM Plex · SIL Open Font License 1.1",
+  "archivo": "ia-writer-duospace.txt"
+ }
+]

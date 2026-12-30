@@ -1,0 +1,21 @@
+@font-face{font-family:Literata;src:url(Literata-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Literata;src:url(Literata-Bold.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#D8BE9E;font:400 17px/1.6 Literata,Georgia,serif}
+main,footer{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{color:#D9A673;line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3rem);margin:0}
+h2{font-size:1.45rem;margin:3rem 0 .75rem;padding-top:1rem;border-top:3px double #3A2A1B}
+h3{font-size:1.1rem;margin:1.5rem 0 .25rem}
+a{color:#E0AE7C}
+a:focus-visible{outline:2px solid #E0AE7C;outline-offset:3px}
+.cab{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;padding:3rem 0 1rem}
+.cab img{width:96px;height:96px}
+.lema{margin:.25rem 0 0;color:#B0977A}
+.boton{display:inline-block;background:#BC8954;color:#000;font-weight:700;text-decoration:none;padding:.85rem 1.5rem;border-radius:12px;margin:1rem 0 .25rem}
+.boton:hover{background:#D9A673}
+.nota{color:#B0977A;font-size:.95rem}
+video{width:100%;max-width:270px;height:auto;aspect-ratio:9/16;border-radius:16px;display:block;border:1px solid #3A2A1B}
+code{overflow-wrap:anywhere;font-size:.9em;color:#E0AE7C}
+li{margin:.35rem 0}
+footer{margin-top:3rem;padding-bottom:3rem;color:#B0977A;font-size:.95rem}
