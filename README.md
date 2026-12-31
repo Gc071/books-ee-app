@@ -2,7 +2,7 @@
 
 Lector de EPUB para Android que también lee en voz alta. Gratis y sin anuncios.
 
-**La descarga todavía no está disponible** · [Página de la app](https://gc071.github.io/books-ee-app/) · [Política de privacidad](https://gc071.github.io/books-ee-app/privacidad.html)
+**[Descargar BooksEE.apk](https://github.com/Gc071/books-ee-app/releases/latest/download/BooksEE.apk)** · [Página de la app](https://gc071.github.io/books-ee-app/) · [Política de privacidad](https://gc071.github.io/books-ee-app/privacidad.html)
 
 | Necesitas | |
 |---|---|
