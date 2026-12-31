@@ -12,12 +12,13 @@ Lector de EPUB para Android que también lee en voz alta. Gratis y sin anuncios.
 
 ## Qué hace
 
-- Lee en voz alta desde la página en la que estás, también con la pantalla apagada.
-- Letra, tamaño, fondo y calidez a tu gusto, con estilos guardados.
-- Subrayados, comentarios, marcadores y diccionario de pronunciación.
-- Estantes, estadísticas y copias de seguridad.
-- Pasar de página con un guiño (opcional, con la cámara).
-- Sincronización entre tus equipos con tu propio Google Drive (opcional).
+- **Escuchar:** lee en voz alta desde la página en la que estás, también con la pantalla apagada. Voz por libro, velocidad, tono, temporizador y diccionario de pronunciación.
+- **Leer:** fondo, color, calidez, fuente y tamaño a tu gusto, con estilos guardados que pueden cambiar solos.
+- **Guiños:** pasa la página con un ojo, sin tocar la pantalla. Es opcional, usa la cámara, funciona sin internet y no guarda imágenes.
+- **Anotar y buscar:** subrayados, comentarios, marcadores y búsqueda en todo el libro.
+- **Biblioteca:** estantes, avance y estadísticas de lectura y escucha.
+- **Sin internet:** exporta e importa tus libros con su avance y tus notas en un solo archivo, o saca un libro como EPUB. Copia diaria de notas y avance dentro de la app.
+- **Entre equipos:** sincronización opcional con tu propio Google Drive.
 
 ## Instalar
 
