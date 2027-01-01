@@ -1,0 +1,10 @@
+{
+  "version": "1.1.5",
+  "codigo": 60,
+  "novedades": [
+    "El código que trae un libro ya no se ejecuta",
+    "Aviso cuando hay una versión nueva",
+    "Arreglo al subrayar varios párrafos",
+    "La voz ya no lee el nombre de las fotos"
+  ]
+}

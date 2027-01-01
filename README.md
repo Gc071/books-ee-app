@@ -24,7 +24,7 @@ Lector de EPUB para Android que también lee en voz alta. Gratis y sin anuncios.
 
 1. Descarga `BooksEE.apk` y ábrelo en tu teléfono.
 2. Si Android lo pide, permite que tu navegador instale apps.
-3. Para actualizar, instala la versión nueva encima.
+3. Para actualizar, instala la versión nueva encima. Desde la 1.1.5, la app avisa cuando hay una.
 
 **Si Android bloquea la instalación:** Books EE no está registrada en la verificación de desarrolladores de Google. Se puede instalar igual con un trámite único de 24 horas: [guía paso a paso](https://gc071.github.io/books-ee-app/#bloqueo).
 
